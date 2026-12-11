@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.3](https://github.com/gduprez/tunnelbar/compare/v0.3.2...v0.3.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update serde to 1.0.230 ([#30](https://github.com/gduprez/tunnelbar/issues/30)) ([3c2a9c3](https://github.com/gduprez/tunnelbar/commit/3c2a9c3c7cdf02e8aa3804c16a5802c7fb2fd8d9))
+* **deps:** update serde_json to 1.0.157 and pin-project-lite to 0.2.19 ([#23](https://github.com/gduprez/tunnelbar/issues/23)) ([ad55978](https://github.com/gduprez/tunnelbar/commit/ad55978a14b69e6814c476e34591bdf2fb5d60ff))
+
 ## [0.3.2](https://github.com/gduprez/tunnelbar/compare/v0.3.1...v0.3.2) (2026-11-24)
 
 
